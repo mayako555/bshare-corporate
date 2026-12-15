@@ -130,28 +130,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* NUMBERS */}
-      <section className="py-20 bg-white border-y border-gray-100">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center text-center md:text-left divide-y md:divide-y-0 md:divide-x divide-gray-200">
-          <div className="w-full md:w-1/5 py-6 md:py-0 md:pr-8 text-center">
-             <h2 className="text-xl font-serif text-[#2c3e50] leading-[1.6]">
-               数字で見る<br/>私たちの今
-             </h2>
-          </div>
-          {[
-            { num: "3", label: "運営サロン店舗" },
-            { num: "11", label: "SALON AGENT\n導入店舗 (検証中含む)" },
-            { num: "13+", label: "美容業界歴" },
-            { num: "100+", label: "目標導入店舗数\n(2027年)" },
-          ].map((stat, idx) => (
-            <div key={idx} className="w-full md:w-1/5 py-6 md:py-0 flex flex-col items-center justify-center">
-              <div className="text-4xl md:text-5xl font-serif text-[#2c3e50] mb-3">{stat.num}</div>
-              <p className="text-[10px] text-gray-500 whitespace-pre-line tracking-wider leading-[1.6]">{stat.label}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* ABOUT US */}
       <section className="relative h-[600px] flex overflow-hidden">
         <div className="absolute inset-0 z-0 bg-[#e8eef2] flex w-full">
